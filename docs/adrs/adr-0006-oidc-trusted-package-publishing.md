@@ -103,3 +103,11 @@ with `bump: none` after the branch is stable.
   releases are governed as `cd.yml` runs from `main`.
 - Retain an npm token fallback: rejected because it weakens the OIDC trust
   boundary and makes successful publication ambiguous.
+
+## 1 December 2026: explicit tokenless publication boundary
+
+Task #97 adopts the reviewed Schema npm client pin in both release jobs, a second
+current-main check immediately before publication, and a required OIDC context with
+separate empty temporary npm configurations. Cleanup and failures are tested using
+the actual workflow shell. Package build, artifact and quality gates are retained.
+Rollback holds publication rather than restoring credentials.
