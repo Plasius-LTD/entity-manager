@@ -9,6 +9,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.3.2] - 2026-12-01
+
 - Patch the single development process-launcher lock entry and verify Windows batch argument parsing without changing dependency ranges (#97).
 
 - Align the tokenless publication client, final main check and isolated npm configuration with the Schema release contract (#97).
@@ -740,3 +754,4 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 [1.2.8]: https://github.com/Plasius-LTD/entity-manager/releases/tag/v1.2.8
 [1.3.0]: https://github.com/Plasius-LTD/entity-manager/releases/tag/v1.3.0
 [1.3.1]: https://github.com/Plasius-LTD/entity-manager/releases/tag/v1.3.1
+[1.3.2]: https://github.com/Plasius-LTD/entity-manager/releases/tag/v1.3.2
