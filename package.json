@@ -46,7 +46,10 @@
     "clean": "rimraf dist",
     "test:coverage": "vitest run --coverage",
     "pack:check": "node scripts/verify-public-package.cjs",
-    "prepublishOnly": "npm run build && npm run pack:check"
+    "prepublishOnly": "npm run build && npm run pack:check",
+    "test:release-policy": "node --test tests/tokenless-release-guards.tests.cjs",
+    "posttest": "npm run test:release-policy",
+    "posttest:coverage": "npm run test:release-policy"
   },
   "keywords": [],
   "author": "Plasius LTD <development@plasius.co.uk>",

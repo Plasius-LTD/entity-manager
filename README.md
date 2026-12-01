@@ -671,3 +671,10 @@ allowed action `npm publish` has been independently verified. Rollback is to
 disable `cd.yml`; an interrupted unpublished release can be retried with
 `prepare` and `bump: none` after `main` is stable.
 <!-- END PLASIUS RELEASE INTEGRITY -->
+
+### Tokenless release safeguards
+
+Releases use protected main `cd.yml`, the production environment and GitHub OIDC.
+The publishing client is pinned, the tested main commit is checked immediately
+before publication, and isolated empty npm configuration prevents stored credential
+fallback. See the [release guard design](docs/design/tokenless-release-guards.md).
