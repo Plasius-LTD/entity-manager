@@ -16,8 +16,8 @@
     "legal"
   ],
   "dependencies": {
-    "@plasius/schema": "^1.5.1",
-    "@plasius/translations": "^1.0.30",
+    "@plasius/schema": "^1.5.7",
+    "@plasius/translations": "^1.0.31",
     "react": "^19.3.1"
   },
   "exports": {
